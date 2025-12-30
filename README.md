@@ -1,0 +1,70 @@
+
+# WeatherInfo
+
+Welcome to **WeatherInfo**, your go-to app for real-time weather updates and forecasts. Stay informed about the weather conditions in your area or any location around the globe.
+
+## Features
+
+- **Current Weather**: Get instant access to the current weather conditions, including temperature, humidity, and wind speed.
+- **Forecasts**: View hourly and daily forecasts to plan your day effectively.
+- **Location Search**: Easily search for weather information by city name or coordinates.
+- **User-Friendly Interface**: Enjoy a clean and intuitive design for seamless navigation.
+- **Weather Alerts**: Receive notifications for severe weather alerts to keep you safe.
+
+## Technologies Used
+
+- **Frontend**: [React.js](https://reactjs.org/) or [Flutter](https://flutter.dev/) (depending on your tech stack)
+- **API**: [OpenWeatherMap API](https://openweathermap.org/api) for retrieving weather data.
+- **State Management**: [Redux](https://redux.js.org/) or [Provider](https://pub.dev/packages/provider) for state management.
+# WeatherInfo
+
+Real-time weather updates and forecasts so you can plan with confidence anywhere.
+
+## Features
+- Current conditions with temperature, humidity, and wind
+- Hourly and daily forecasts
+- Location search by city or coordinates
+- Weather alerts to keep you safe
+- Clean, simple UI
+
+## Tech
+- Frontend: React.js (or Flutter)
+- Weather data: OpenWeatherMap API
+- State management: Redux or Provider
+
+## Installation
+1. Clone:
+   ```bash
+   git clone https://github.com/vivekdeveloper20/weatherInfo-main.git
+   cd weatherInfo-main
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+3. Run dev server:
+   ```bash
+   npm start
+   # or
+   yarn start
+   ```
+4. Open http://localhost:3000
+
+## Usage
+- Enter a city to get current weather and forecasts.
+- Click a result for details.
+- Enable notifications to receive alerts.
+
+## Contributing
+PRs welcome—fork, branch, and open a pull request.
+
+## License
+MIT
+
+## Contact
+- Name: Vivek Kumar
+- GitHub: https://github.com/vivekdeveloper20
+- LinkedIn: https://www.linkedin.com/in/vivekkumar56/
+- Email: vivekkumarlpu1@gmail.com
